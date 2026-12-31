@@ -1,0 +1,13 @@
+<!-- The archive — served at "/articles". Rows come from src/data/collections/articles.json. -->
+<LayoutsMain title="All Stories" description="Every story The Newspaper has published, newest first." :menuItems="articles">
+
+    <SectionsPageHeader
+        eyebrow="The Archive"
+        heading="All Stories"
+        body="Everything we have published, newest first. Eight stories so far — each one reported until it held up."/>
+
+    <SectionsArchive :items="articles"/>
+
+    <SectionsNewsletter/>
+
+</LayoutsMain>

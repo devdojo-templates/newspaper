@@ -1,0 +1,34 @@
+<!-- The front page — served at "/". Stories come from src/data/collections/articles.json. -->
+<LayoutsMain title="Home" description="The Newspaper — an independent record of the quiet forces shaping how we live." :menuItems="articles">
+
+
+    <SectionsLead :items="articles"/>
+
+    <SectionsCategoryStrip
+        anchor="technology"
+        heading="Technology"
+        category="Technology"
+        layout="list"
+        :items="articles"/>
+
+    <SectionsCategoryStrip
+        anchor="culture"
+        heading="Culture"
+        category="Culture"
+        layout="grid"
+        :items="articles"/>
+
+    <SectionsFeature anchor="climate"/>
+
+    <SectionsCategoryStrip
+        anchor="cities"
+        heading="Cities"
+        category="Cities"
+        layout="list"
+        :items="articles"/>
+
+    <SectionsOpinion :items="opinions"/>
+
+    <SectionsNewsletter/>
+
+</LayoutsMain>
